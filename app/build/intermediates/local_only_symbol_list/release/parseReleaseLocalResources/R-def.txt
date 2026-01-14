@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable widget_background
+id widget_content
+id widget_counts
+id widget_title
+layout widget_poop_counter
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string continue_button
+string create_group
+string display_name_hint
+string invite_code_hint
+string join_group
+string setup_subtitle
+string setup_title
+string share_invite
+string widget_description
+string widget_title
+style Theme.DailyDrop
+xml poop_counter_widget_info

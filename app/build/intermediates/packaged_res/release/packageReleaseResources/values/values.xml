@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#6750A4</color>
+    <string name="app_name">Daily Drop</string>
+    <string name="continue_button">Continue</string>
+    <string name="create_group">Create Group</string>
+    <string name="display_name_hint">Your name</string>
+    <string name="invite_code_hint">Invite code</string>
+    <string name="join_group">Join Group</string>
+    <string name="setup_subtitle">Enter your display name</string>
+    <string name="setup_title">Welcome to Daily Drop</string>
+    <string name="share_invite">Share Invite</string>
+    <string name="widget_description">Track your daily drops with friends</string>
+    <string name="widget_title">Daily Drop 💩</string>
+    <style name="Theme.DailyDrop" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EADDFF</item>
+        <item name="colorOnPrimaryContainer">#21005D</item>
+        <item name="android:windowBackground">#FFFBFE</item>
+    </style>
+</resources>
